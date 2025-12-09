@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Matriz de Tarifas Base - PMV Agency</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+    
+    <style>
+        /* --- VARIABLES DE MARCA --- */
+        :root {
+            --pmv-blue: #00b4ff;
+            --pmv-dark: #171d20;
+            --pmv-gray: #f4f6f8;
+            --pmv-white: #ffffff;
+            --pmv-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+        }
+
+        /* --- ESTILOS GENERALES --- */
+        body { font-family: 'Open Sans', sans-serif; margin: 0; background-color: var(--pmv-gray); color: var(--pmv-dark); padding: 50px 0; }
+        .container { max-width: 900px; margin: 0 auto; padding: 0 20px; }
+
+        /* --- HEADER Y TÍTULO --- */
+        .header-section {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-end;
+            margin-bottom: 40px;
+            padding-bottom: 20px;
+            border-bottom: 3px solid var(--pmv-blue);
+        }
+        .logo-img {
+            height: 60px;
+            width: auto;
+            max-width: 220px;
+            object-fit: contain;
+        }
+        h1 { font-size: 2.2rem; font-weight: 800; color: var(--pmv-dark); margin: 0; }
+        .subtitle { font-size: 1.1rem; color: #666; font-weight: 600; margin-top: 5px; }
+
+        /* --- TARJETAS Y SECCIONES --- */
+        .section-card {
+            background: var(--pmv-white);
+            border-radius: 12px;
+            padding: 30px;
+            margin-bottom: 30px;
+            box-shadow: var(--pmv-shadow);
+            border: 1px solid #e0e6eb;
+        }
+        h2 { 
+            color: var(--pmv-blue); 
+            font-size: 1.5rem; 
+            font-weight: 700; 
+            margin-top: 0; 
+            margin-bottom: 20px; 
+            border-bottom: 2px solid #eee;
+            padding-bottom: 10px;
+        }
+
+        /* --- TABLAS DE TARIFAS --- */
+        table { width: 100%; border-collapse: collapse; margin-top: 15px; }
+        th { 
+            text-align: left; 
+            background-color: var(--pmv-dark); 
+            color: var(--pmv-white); 
+            font-size: 0.9rem; 
+            padding: 12px 15px; 
+            text-transform: uppercase; 
+            letter-spacing: 0.5px;
+        }
+        td { 
+            padding: 15px 15px; 
+            border-bottom: 1px solid #f0f0f0; 
+            vertical-align: middle; 
+            font-size: 1rem;
+        }
+        tr:last-child td { border-bottom: none; }
+        .valor-cell { font-weight: 700; text-align: right; color: var(--pmv-dark); }
+        .unit-cell { color: #888; font-size: 0.85rem; }
+        .rate-col { width: 15%; text-align: right; }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        
+        <div class="header-section">
+            <div>
+                <h1>MATRIZ DE TARIFAS BASE</h1>
+                <p class="subtitle">Tarifas horarias y fijas de PMV Agency (Precios en USD)</p>
+            </div>
+            <img class="logo-img" src="pmvgray.png" alt="PMV Agency Logo">
+        </div>
+
+        <div class="section-card">
+            <h2>1. Perfiles de Producción (Costo por Hora)</h2>
+            <table id="tblPerfiles">
+                <thead>
+                    <tr>
+                        <th style="width: 40%">Rol</th>
+                        <th>Unidad de Medida</th>
+                        <th class="rate-col">Tarifa Fotografía (USD/hr)</th>
+                        <th class="rate-col">Tarifa Audiovisual (USD/hr)</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td>DIRECTOR</td><td class="unit-cell">Hora</td><td class="valor-cell">22.50</td><td class="valor-cell">30.00</td></tr>
+                    <tr><td>PRODUCTOR</td><td class="unit-cell">Hora</td><td class="valor-cell">18.75</td><td class="valor-cell">25.00</td></tr>
+                    <tr><td>POSTPRODUCTOR</td><td class="unit-cell">Hora</td><td class="valor-cell">18.75</td><td class="valor-cell">25.00</td></tr>
+                    <tr><td>OPERADOR / ASISTENTE</td><td class="unit-cell">Hora</td><td class="valor-cell">16.00</td><td class="valor-cell">22.00</td></tr>
+                    <tr><td>GAFFER / TÉCNICO</td><td class="unit-cell">Hora</td><td class="valor-cell">13.00</td><td class="valor-cell">17.50</td></tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="section-card">
+            <h2>2. Equipos y Servicios Técnicos</h2>
+            <table id="tblEquipos">
+                <thead>
+                    <tr>
+                        <th style="width: 40%">Equipo / Servicio</th>
+                        <th>Tipo de Tarifa</th>
+                        <th class="rate-col">Tarifa Fotografía (USD)</th>
+                        <th class="rate-col">Tarifa Audiovisual (USD)</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td>CÁMARAS (Por unidad)</td><td class="unit-cell">Por Hora</td><td class="valor-cell">10.00</td><td class="valor-cell">10.00</td></tr>
+                    <tr><td>LUCES (Por unidad)</td><td class="unit-cell">Por Hora</td><td class="valor-cell">10.00</td><td class="valor-cell">10.00</td></tr>
+                    <tr><td>AUDIO - RODE</td><td class="unit-cell">Por Hora</td><td class="valor-cell">0.00</td><td class="valor-cell">5.00</td></tr>
+                    <tr><td>MIXER AUDIO</td><td class="unit-cell">Por Hora</td><td class="valor-cell">0.00</td><td class="valor-cell">20.00</td></tr>
+                    <tr><td>MIXER VIDEO</td><td class="unit-cell">Por Hora</td><td class="valor-cell">0.00</td><td class="valor-cell">20.00</td></tr>
+                    <tr><td>MAQUILLAJE</td><td class="unit-cell">Por Hora</td><td class="valor-cell">50.00</td><td class="valor-cell">50.00</td></tr>
+                    <tr style="background:#f9f9f9;">
+                        <td><strong>DRON</strong></td>
+                        <td class="unit-cell"><strong>Costo Fijo (Por Día/Unidad)</strong></td>
+                        <td class="valor-cell"><strong>200.00</strong></td>
+                        <td class="valor-cell"><strong>350.00</strong></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="section-card">
+            <h2>3. Recursos de Post Producción</h2>
+            <table id="tblRecursosPost">
+                <thead>
+                    <tr>
+                        <th style="width: 40%">Recurso Digital</th>
+                        <th>Unidad de Medida</th>
+                        <th class="rate-col">Tarifa Fotografía (USD)</th>
+                        <th class="rate-col">Tarifa Audiovisual (USD)</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td>VOZ-OFF</td><td class="unit-cell">Por Minuto</td><td class="valor-cell">0.00</td><td class="valor-cell">45.00</td></tr>
+                    <tr><td>SUBTÍTULOS</td><td class="unit-cell">Por Minuto</td><td class="valor-cell">0.00</td><td class="valor-cell">10.00</td></tr>
+                    <tr><td>VIDEO-STOCK</td><td class="unit-cell">Por Unidad</td><td class="valor-cell">0.00</td><td class="valor-cell">50.00</td></tr>
+                    <tr><td>ANIMACIÓN (Motion Graphics)</td><td class="unit-cell">Por Minuto</td><td class="valor-cell">0.00</td><td class="valor-cell">50.00</td></tr>
+                </tbody>
+            </table>
+        </div>
+
+        <p style="text-align:center; font-size:0.85em; color:#888; margin-top:40px;">
+            &copy; 2025 PMV Agency. Matriz de Tarifas sujeta a revisión anual. Todos los precios están expresados en Dólares Americanos (USD).
+        </p>
+
+    </div>
+
+</body>
+</html>
